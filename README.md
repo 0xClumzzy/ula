@@ -61,9 +61,9 @@ ula --no-color
 ula --hook
 ```
 
-Categories: `hacker`, `philosopher`, `psychologist`, `artist`, `writer`
-(aliases like `hackers`, `philosophy`, `psych`, `rapper`, `poet`, `story` work
-too).
+Categories: `hacker`, `philosopher`, `psychologist`, `artist`, `writer`,
+`scripture` (aliases like `hackers`, `philosophy`, `psych`, `rapper`, `poet`,
+`bible` work too).
 
 ## Where the quotes live
 

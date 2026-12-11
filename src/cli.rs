@@ -12,7 +12,7 @@ usage:
   ula --hook                 print the shell hook for your rc file
 
 categories:
-  hacker, philosopher, psychologist, artist, writer
+  hacker, philosopher, psychologist, artist, writer, scripture
 
 options:
   -c, --category <CAT>        restrict to one category
@@ -80,7 +80,7 @@ impl Args {
 fn category(value: &str) -> Category {
     Category::parse(value).unwrap_or_else(|| {
         crate::die(&format!(
-            "unknown category: {value} (hacker, philosopher, psychologist, artist, writer)"
+            "unknown category: {value} (hacker, philosopher, psychologist, artist, writer, scripture)"
         ))
     })
 }

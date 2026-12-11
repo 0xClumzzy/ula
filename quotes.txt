@@ -213,3 +213,75 @@ writer|Terry Pratchett|Real stupidity beats artificial intelligence every time.
 writer|Aldous Huxley|Experience is not what happens to a man; it is what a man does with what happens to him.
 writer|Joan Didion|We tell ourselves stories in order to live.
 writer|Hunter S. Thompson|Buy the ticket, take the ride.
+scripture|Genesis|In the beginning God created the heaven and the earth.
+scripture|Genesis|Let there be light.
+scripture|Psalms|The Lord is my shepherd; I shall not want.
+scripture|Psalms|The fear of the Lord is the beginning of wisdom.
+scripture|Psalms|This is the day which the Lord hath made; we will rejoice and be glad in it.
+scripture|Proverbs|A soft answer turneth away wrath.
+scripture|Proverbs|Pride goeth before destruction, and an haughty spirit before a fall.
+scripture|Proverbs|Trust in the Lord with all thine heart; and lean not unto thine own understanding.
+scripture|Proverbs|A merry heart doeth good like a medicine.
+scripture|Ecclesiastes|Vanity of vanities, all is vanity.
+scripture|Ecclesiastes|To every thing there is a season, and a time to every purpose under the heaven.
+scripture|Ecclesiastes|There is no new thing under the sun.
+scripture|Ecclesiastes|Whatsoever thy hand findeth to do, do it with thy might.
+scripture|Ecclesiastes|The race is not to the swift, nor the battle to the strong.
+scripture|Isaiah|They shall beat their swords into plowshares.
+scripture|Micah|What doth the Lord require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?
+scripture|Job|The Lord gave, and the Lord hath taken away; blessed be the name of the Lord.
+scripture|Job|Man is born unto trouble, as the sparks fly upward.
+scripture|Matthew|Ask, and it shall be given you; seek, and ye shall find.
+scripture|Matthew|Blessed are the meek: for they shall inherit the earth.
+scripture|Matthew|Man shall not live by bread alone.
+scripture|Matthew|Judge not, that ye be not judged.
+scripture|Matthew|By their fruits ye shall know them.
+scripture|Matthew|Love thy neighbour as thyself.
+scripture|Matthew|The spirit indeed is willing, but the flesh is weak.
+scripture|Matthew|For what is a man profited, if he shall gain the whole world, and lose his own soul?
+scripture|Matthew|Come unto me, all ye that labour and are heavy laden, and I will give you rest.
+scripture|Matthew|Many are called, but few are chosen.
+scripture|John|In the beginning was the Word.
+scripture|John|The truth shall make you free.
+scripture|John|I am the way, the truth, and the life.
+scripture|John|Greater love hath no man than this, that a man lay down his life for his friends.
+scripture|John|He that is without sin among you, let him first cast a stone.
+scripture|Romans|The wages of sin is death.
+scripture|Romans|Be not overcome of evil, but overcome evil with good.
+scripture|Romans|Vengeance is mine; I will repay, saith the Lord.
+scripture|1 Corinthians|For now we see through a glass, darkly.
+scripture|1 Corinthians|And now abideth faith, hope, charity, these three; but the greatest of these is charity.
+scripture|1 Corinthians|Charity suffereth long, and is kind.
+scripture|Hebrews|Faith is the substance of things hoped for, the evidence of things not seen.
+scripture|Mark|A house divided against itself cannot stand.
+scripture|Luke|Physician, heal thyself.
+scripture|Galatians|Bear ye one another's burdens.
+scripture|1 Timothy|The love of money is the root of all evil.
+scripture|Genesis|Am I my brother's keeper?
+scripture|Genesis|For dust thou art, and unto dust shalt thou return.
+scripture|Genesis|This is now bone of my bones, and flesh of my flesh.
+scripture|Genesis|Be fruitful, and multiply.
+scripture|Genesis|In the sweat of thy face shalt thou eat bread.
+scripture|Exodus|Eye for eye, tooth for tooth.
+scripture|Exodus|A land flowing with milk and honey.
+scripture|Psalms|Yea, though I walk through the valley of the shadow of death, I will fear no evil.
+scripture|Psalms|Keep me as the apple of the eye.
+scripture|Job|I am escaped with the skin of my teeth.
+scripture|Isaiah|Woe is me! for I am undone.
+scripture|Isaiah|Behold, the nations are as a drop of a bucket.
+scripture|Jeremiah|Can the Ethiopian change his skin, or the leopard his spots?
+scripture|Hosea|For they have sown the wind, and they shall reap the whirlwind.
+scripture|Matthew|Ye are the salt of the earth.
+scripture|Matthew|Neither cast ye your pearls before swine.
+scripture|Matthew|If the blind lead the blind, both shall fall into the ditch.
+scripture|Matthew|Strait is the gate, and narrow is the way.
+scripture|Matthew|Let him deny himself, and take up his cross, and follow me.
+scripture|Matthew|And they covenanted with him for thirty pieces of silver.
+scripture|Luke|Go, and do thou likewise.
+scripture|Romans|The powers that be are ordained of God.
+scripture|1 Thessalonians|Your labour of love.
+scripture|1 Timothy|Fight the good fight of faith.
+scripture|2 Corinthians|A thorn in the flesh.
+scripture|Revelation|Behold, I stand at the door, and knock.
+scripture|Revelation|I am Alpha and Omega, the beginning and the ending.
+scripture|Revelation|And I saw a new heaven and a new earth.

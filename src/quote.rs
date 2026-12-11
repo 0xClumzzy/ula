@@ -9,15 +9,17 @@ pub enum Category {
     Psychologist,
     Artist,
     Writer,
+    Scripture,
 }
 
 impl Category {
-    pub const ALL: [Category; 5] = [
+    pub const ALL: [Category; 6] = [
         Category::Hacker,
         Category::Philosopher,
         Category::Psychologist,
         Category::Artist,
         Category::Writer,
+        Category::Scripture,
     ];
 
     pub fn parse(value: &str) -> Option<Category> {
@@ -33,6 +35,8 @@ impl Category {
             | "novelist" | "novelists" | "story" | "stories" | "storyteller" => {
                 Some(Category::Writer)
             }
+            "scripture" | "scriptures" | "bible" | "biblical" | "verse" | "verses" | "gospel"
+            | "holy" => Some(Category::Scripture),
             _ => None,
         }
     }
@@ -44,6 +48,7 @@ impl Category {
             Category::Psychologist => "psychologist",
             Category::Artist => "artist",
             Category::Writer => "writer",
+            Category::Scripture => "scripture",
         }
     }
 }
@@ -190,6 +195,7 @@ mod tests {
         assert_eq!(Category::parse("rapper"), Some(Category::Artist));
         assert_eq!(Category::parse("poet"), Some(Category::Writer));
         assert_eq!(Category::parse("poetry"), Some(Category::Writer));
+        assert_eq!(Category::parse("bible"), Some(Category::Scripture));
         assert_eq!(Category::parse("math"), None);
     }
 }
