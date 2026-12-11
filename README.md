@@ -5,18 +5,7 @@
 
 A fastfetch-style splash for your shell: the `ula` wordmark and one quote in a
 little framed card
-
-```
-  ♡ ula
-
-  ╭─ ❝ quote ────────────── writer ╮
-  │                                │
-  │  Forever is composed of nows.  │
-  │                                │
-  │            -- Emily Dickinson  │
-  ╰────────────────────────────────╯
-```
-
+<img width="544" height="186" alt="image" src="https://github.com/user-attachments/assets/64e22bee-1537-4d08-9da7-769fbe021e93" />
 ## Install
 
 One line:
@@ -88,3 +77,5 @@ terminal width.
 # or, if you installed with cargo:
 cargo uninstall ula
 ```
+
+*Yours Faithfully*- ***0xClumzZy***
