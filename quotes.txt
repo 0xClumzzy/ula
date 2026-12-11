@@ -1,0 +1,215 @@
+# ula quotes
+# format: category | author | quote
+# category is one of: hacker, philosopher, psychologist
+
+hacker|Edsger W. Dijkstra|Simplicity is prerequisite for reliability.
+hacker|Edsger W. Dijkstra|Program testing can be used to show the presence of bugs, but never to show their absence.
+hacker|Edsger W. Dijkstra|The question of whether machines can think is about as relevant as the question of whether submarines can swim.
+hacker|Alan Kay|The best way to predict the future is to invent it.
+hacker|Alan Kay|Simple things should be simple, complex things should be possible.
+hacker|Alan Perlis|A language that doesn't affect the way you think about programming is not worth knowing.
+hacker|Alan Perlis|Fools ignore complexity. Pragmatists suffer it. Some can avoid it. Geniuses remove it.
+hacker|Ken Thompson|You can't trust code that you did not totally create yourself.
+hacker|Brian Kernighan|Debugging is twice as hard as writing the code in the first place.
+hacker|Rob Pike|Data dominates. If you've chosen the right data structures, the algorithms will be self-evident.
+hacker|Fred Brooks|All programmers are optimists.
+hacker|Grace Hopper|The most dangerous phrase in the language is: we've always done it this way.
+hacker|John Carmack|Focus is a matter of deciding what things you're not going to do.
+hacker|Linus Torvalds|Talk is cheap. Show me the code.
+hacker|Larry Wall|The three great virtues of a programmer: laziness, impatience, and hubris.
+hacker|Bjarne Stroustrup|There are only two kinds of languages: the ones people complain about and the ones nobody uses.
+hacker|David Wheeler|All problems in computer science can be solved by another level of indirection.
+hacker|Phil Karlton|There are only two hard things in computer science: cache invalidation and naming things.
+hacker|Jamie Zawinski|Some people, when confronted with a problem, think: I know, I'll use regular expressions. Now they have two problems.
+hacker|Kent Beck|Make it work, make it right, make it fast.
+hacker|Donald Knuth|Premature optimization is the root of all evil.
+hacker|Mark Weiser|The most profound technologies are those that disappear.
+hacker|Arthur C. Clarke|Any sufficiently advanced technology is indistinguishable from magic.
+hacker|Gordon Bell|The cheapest, fastest, most reliable components are those that aren't there.
+hacker|Grady Booch|The function of good software is to make the complex appear simple.
+hacker|John Johnson|First, solve the problem. Then, write the code.
+hacker|Jessica Gaston|One man's crappy software is another man's full-time job.
+hacker|Hacker proverb|Weeks of coding can save you hours of planning.
+hacker|Steve Jobs|Real artists ship.
+hacker|Dennis Ritchie|Unix is basically a simple operating system, but you have to be a genius to understand the simplicity.
+hacker|Alan Perlis|One man's constant is another man's variable.
+hacker|Alan Perlis|Simplicity does not precede complexity, but follows it.
+hacker|Alan Perlis|There are two ways to write error-free programs; only the third one works.
+hacker|Alan Perlis|Optimization hinders evolution.
+hacker|Alan Perlis|A year spent in artificial intelligence is enough to make one believe in God.
+hacker|Edsger W. Dijkstra|The purpose of abstracting is not to be vague, but to create a new semantic level in which one can be absolutely precise.
+hacker|Eric S. Raymond|Computer science education cannot make anybody an expert programmer any more than studying brushes and pigment can make somebody an expert painter.
+hacker|Richard Stallman|A hacker is someone who enjoys playful cleverness, not necessarily with computers.
+hacker|John F. Woods|Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live.
+hacker|Guy Steele|Good programmers don't just write programs. They build a working vocabulary.
+philosopher|Socrates|The unexamined life is not worth living.
+philosopher|Socrates|The only true wisdom is in knowing you know nothing.
+philosopher|Heraclitus|No man ever steps in the same river twice, for it's not the same river and he's not the same man.
+philosopher|Seneca|We suffer more often in imagination than in reality.
+philosopher|Seneca|It is not that we have a short time to live, but that we waste much of it.
+philosopher|Epictetus|First say to yourself what you would be; then do what you have to do.
+philosopher|Epictetus|Men are disturbed not by things, but by the views they take of them.
+philosopher|Marcus Aurelius|You have power over your mind, not outside events. Realize this, and you will find strength.
+philosopher|Marcus Aurelius|The impediment to action advances action. What stands in the way becomes the way.
+philosopher|Marcus Aurelius|The happiness of your life depends upon the quality of your thoughts.
+philosopher|Friedrich Nietzsche|He who has a why to live can bear almost any how.
+philosopher|Søren Kierkegaard|Life can only be understood backwards; but it must be lived forwards.
+philosopher|Albert Camus|In the depth of winter, I finally learned that there was in me an invincible summer.
+philosopher|Albert Camus|One must imagine Sisyphus happy.
+philosopher|Jean-Paul Sartre|Everything has been figured out, except how to live.
+philosopher|Ludwig Wittgenstein|The limits of my language mean the limits of my world.
+philosopher|Aristotle|Happiness depends upon ourselves.
+philosopher|Lao Tzu|A journey of a thousand miles begins with a single step.
+philosopher|Lao Tzu|Knowing others is intelligence; knowing yourself is true wisdom.
+philosopher|Blaise Pascal|All of humanity's problems stem from man's inability to sit quietly in a room alone.
+philosopher|Bertrand Russell|The whole problem with the world is that fools and fanatics are always so certain of themselves, and wiser people so full of doubts.
+philosopher|Ralph Waldo Emerson|Do not go where the path may lead, go instead where there is no path and leave a trail.
+philosopher|Epicurus|Nothing is enough for the man to whom enough is too little.
+philosopher|Plato|Philosophy begins in wonder.
+philosopher|Rumi|The wound is the place where light enters you.
+philosopher|René Descartes|I think, therefore I am.
+philosopher|Protagoras|Man is the measure of all things.
+philosopher|Simone Weil|Attention is the rarest and purest form of generosity.
+philosopher|Solon|Nothing in excess.
+philosopher|Persian proverb|This too shall pass.
+philosopher|Ludwig Wittgenstein|Whereof one cannot speak, thereof one must be silent.
+philosopher|William of Ockham|Entities should not be multiplied unnecessarily.
+philosopher|Thomas Hobbes|The life of man in a state of nature is solitary, poor, nasty, brutish, and short.
+philosopher|René Descartes|If you would be a real seeker after truth, it is necessary that at least once in your life you doubt, as far as possible, all things.
+philosopher|Karl Marx|Philosophers have hitherto only interpreted the world in various ways; the point, however, is to change it.
+philosopher|Jean-Jacques Rousseau|Man is born free, and everywhere he is in chains.
+philosopher|Arthur Schopenhauer|Talent hits a target no one else can hit. Genius hits a target no one else can see.
+philosopher|Friedrich Nietzsche|That which does not kill us makes us stronger.
+philosopher|Immanuel Kant|Sapere aude. Dare to know.
+philosopher|Heraclitus|Everything flows.
+philosopher|Epicurus|Death does not concern us: as long as we exist, death is not here; when it comes, we no longer exist.
+philosopher|Confucius|It does not matter how slowly you go as long as you do not stop.
+philosopher|Simone de Beauvoir|One is not born, but rather becomes, a woman.
+philosopher|Democritus|Nothing exists except atoms and space; everything else is opinion.
+philosopher|Diogenes|I am a citizen of the world.
+philosopher|Cicero|If you have a garden and a library, you have everything you need.
+philosopher|Lucretius|Nothing can be created from nothing.
+philosopher|Epictetus|We have two ears and one mouth so that we can listen twice as much as we speak.
+philosopher|Epictetus|No man is free who is not master of himself.
+philosopher|Marcus Aurelius|Waste no more time arguing about what a good man should be. Be one.
+philosopher|Heraclitus|Character is destiny.
+philosopher|Seneca|Fate leads the willing and drags the unwilling.
+philosopher|Augustine|Love, and do what you will.
+philosopher|Francis Bacon|Knowledge is power.
+philosopher|Niccolo Machiavelli|Everyone sees what you appear to be, few experience what you really are.
+philosopher|Michel de Montaigne|He who fears he shall suffer, already suffers what he fears.
+philosopher|Baruch Spinoza|All things excellent are as difficult as they are rare.
+philosopher|Rene Descartes|It is not enough to have a good mind; the main thing is to use it well.
+philosopher|Blaise Pascal|The heart has its reasons which reason knows nothing of.
+philosopher|Gottfried Wilhelm Leibniz|Why is there something rather than nothing?
+philosopher|John Locke|No man's knowledge here can go beyond his experience.
+philosopher|George Berkeley|To be is to be perceived.
+philosopher|David Hume|A wise man proportions his belief to the evidence.
+philosopher|Voltaire|Common sense is not so common.
+philosopher|Immanuel Kant|Out of the crooked timber of humanity, no straight thing was ever made.
+philosopher|Georg Wilhelm Friedrich Hegel|Only one man ever understood me, and he didn't understand me.
+philosopher|Arthur Schopenhauer|A man can be himself only so long as he is alone.
+philosopher|Søren Kierkegaard|Anxiety is the dizziness of freedom.
+philosopher|Friedrich Nietzsche|And if you gaze long into an abyss, the abyss gazes also into you.
+philosopher|Friedrich Nietzsche|Without music, life would be a mistake.
+philosopher|John Stuart Mill|He who knows only his own side of the case knows little of that.
+philosopher|Henry David Thoreau|Our life is frittered away by detail. Simplify, simplify.
+philosopher|George Santayana|Those who cannot remember the past are condemned to repeat it.
+philosopher|G. K. Chesterton|There are no uninteresting things, only uninterested people.
+philosopher|Bertrand Russell|The good life is one inspired by love and guided by knowledge.
+philosopher|Martin Heidegger|Language is the house of being.
+philosopher|Jean-Paul Sartre|Man is condemned to be free.
+philosopher|Hannah Arendt|The most radical revolutionary will become a conservative the day after the revolution.
+philosopher|Simone Weil|The love of our neighbor in all its fullness simply means being able to say: what are you going through?
+philosopher|Franz Kafka|A book must be the axe for the frozen sea within us.
+philosopher|Franz Kafka|I am a cage, in search of a bird.
+philosopher|Fyodor Dostoevsky|Beauty will save the world.
+philosopher|Fyodor Dostoevsky|The secret of man's being is not only to live but to have something to live for.
+psychologist|Carl Jung|Until you make the unconscious conscious, it will direct your life and you will call it fate.
+psychologist|Carl Jung|Loneliness does not come from having no people around, but from being unable to communicate the things that seem important to oneself.
+psychologist|Carl Jung|The shoe that fits one person pinches another; there is no recipe for living that suits all cases.
+psychologist|Viktor Frankl|When we are no longer able to change a situation, we are challenged to change ourselves.
+psychologist|Viktor Frankl|Everything can be taken from a man but one thing: the last of the human freedoms, to choose one's attitude in any given set of circumstances.
+psychologist|Carl Rogers|The curious paradox is that when I accept myself just as I am, then I can change.
+psychologist|Carl Rogers|The good life is a process, not a state of being.
+psychologist|Daniel Kahneman|Nothing in life is as important as you think it is, while you are thinking about it.
+psychologist|Daniel Kahneman|A reliable way to make people believe in falsehoods is frequent repetition.
+psychologist|B. F. Skinner|A failure is not always a mistake; it may simply be the best one can do under the circumstances. The real mistake is to stop trying.
+psychologist|Sigmund Freud|One day, in retrospect, the years of struggle will strike you as the most beautiful.
+psychologist|Sigmund Freud|Dreams are the royal road to the unconscious.
+psychologist|Erich Fromm|The task we must set for ourselves is not to feel secure, but to be able to tolerate insecurity.
+psychologist|Erich Fromm|Man's main task in life is to give birth to himself.
+psychologist|William James|The art of being wise is the art of knowing what to overlook.
+psychologist|Carol Dweck|Becoming is better than being.
+psychologist|Abraham Maslow|If you deliberately plan to be less than you are capable of being, you'll be unhappy the rest of your life.
+psychologist|Abraham Maslow|What is necessary to change a person is to change his awareness of himself.
+psychologist|F. M. Alexander|People do not decide their futures, they decide their habits and their habits decide their futures.
+psychologist|Anaïs Nin|We don't see things as they are, we see them as we are.
+psychologist|Peter A. Levine|Trauma is not what happens to us, but what we hold inside in the absence of an empathetic witness.
+psychologist|Brené Brown|What we know matters, but who we are matters more.
+psychologist|Mihaly Csikszentmihalyi|Control of consciousness determines the quality of life.
+psychologist|Rollo May|The opposite of courage in our society is not cowardice, it is conformity.
+psychologist|Carl Jung|We cannot change anything until we accept it. Condemnation does not liberate, it oppresses.
+psychologist|Carl Jung|Neurosis is always a substitute for legitimate suffering.
+psychologist|Carl Jung|The least of things with a meaning is worth more in life than the greatest of things without it.
+psychologist|Carl Jung|Knowing your own darkness is the best method for dealing with the darkness of other people.
+psychologist|Carl Jung|One does not become enlightened by imagining figures of light, but by making the darkness conscious.
+psychologist|Carl Jung|The meeting of two personalities is like the contact of two chemical substances: if there is any reaction, both are transformed.
+artist|J. Cole|No such thing as a life that's better than yours.
+artist|J. Cole|It's beauty in the struggle, ugliness in the success.
+artist|J. Cole|Follow your heart. Don't follow what you've been told you're supposed to do.
+artist|Nas|I never sleep, 'cause sleep is the cousin of death.
+artist|Nas|I know I can be what I wanna be.
+artist|Jay-Z|I'm not a businessman; I'm a business, man.
+artist|Lauryn Hill|How you gon' win when you ain't right within?
+artist|Lauryn Hill|It could all be so simple, but you'd rather make it hard.
+artist|Kendrick Lamar|We gon' be alright.
+artist|Kendrick Lamar|Sit down, be humble.
+artist|Tupac Shakur|I see no changes, all I see is racist faces.
+artist|Andre 3000|You can plan a pretty picnic but you can't predict the weather.
+artist|Eminem|You only get one shot, do not miss your chance to blow.
+artist|Drake|Started from the bottom, now we're here.
+artist|Rakim|It ain't where you're from, it's where you're at.
+artist|Q-Tip|Industry rule number four thousand and eighty: record company people are shady.
+artist|Nipsey Hussle|The marathon continues.
+writer|William Shakespeare|We are such stuff as dreams are made on.
+writer|William Shakespeare|To thine own self be true.
+writer|William Blake|To see a world in a grain of sand, and a heaven in a wild flower.
+writer|William Blake|The road of excess leads to the palace of wisdom.
+writer|Emily Dickinson|Hope is the thing with feathers that perches in the soul.
+writer|Emily Dickinson|Forever is composed of nows.
+writer|Walt Whitman|I am large, I contain multitudes.
+writer|Robert Frost|I took the one less traveled by, and that has made all the difference.
+writer|Robert Frost|The best way out is always through.
+writer|W. B. Yeats|Things fall apart; the centre cannot hold.
+writer|Rainer Maria Rilke|Be patient toward all that is unsolved in your heart and try to love the questions themselves.
+writer|John Keats|Beauty is truth, truth beauty.
+writer|Percy Bysshe Shelley|Poets are the unacknowledged legislators of the world.
+writer|Mary Oliver|Tell me, what is it you plan to do with your one wild and precious life?
+writer|Edgar Allan Poe|All that we see or seem is but a dream within a dream.
+writer|Sappho|Someone will remember us, I say, even in another time.
+writer|Langston Hughes|Hold fast to dreams, for if dreams die, life is a broken-winged bird that cannot fly.
+writer|George Orwell|All animals are equal, but some animals are more equal than others.
+writer|George Orwell|Who controls the past controls the future. Who controls the present controls the past.
+writer|Virginia Woolf|A woman must have money and a room of her own if she is to write fiction.
+writer|James Baldwin|Not everything that is faced can be changed, but nothing can be changed until it is faced.
+writer|Kurt Vonnegut|We are what we pretend to be, so we must be careful about what we pretend to be.
+writer|Ray Bradbury|Stuff your eyes with wonder.
+writer|Jorge Luis Borges|I have always imagined that paradise will be a kind of library.
+writer|Toni Morrison|If there's a book that you want to read, but it hasn't been written yet, then you must write it.
+writer|Ursula K. Le Guin|The only thing that makes life possible is permanent, intolerable uncertainty: not knowing what comes next.
+writer|Douglas Adams|I love deadlines. I like the whooshing sound they make as they fly by.
+writer|Mark Twain|The report of my death was an exaggeration.
+writer|Ernest Hemingway|The world breaks everyone, and afterward many are strong at the broken places.
+writer|F. Scott Fitzgerald|So we beat on, boats against the current, borne back ceaselessly into the past.
+writer|Jane Austen|It is a truth universally acknowledged, that a single man in possession of a good fortune must be in want of a wife.
+writer|Charles Dickens|It was the best of times, it was the worst of times.
+writer|Leo Tolstoy|All happy families are alike; each unhappy family is unhappy in its own way.
+writer|Oscar Wilde|We are all in the gutter, but some of us are looking at the stars.
+writer|Emily Bronte|Whatever our souls are made of, his and mine are the same.
+writer|Haruki Murakami|If you only read the books that everyone else is reading, you can only think what everyone else is thinking.
+writer|Neil Gaiman|Make good art.
+writer|Terry Pratchett|Real stupidity beats artificial intelligence every time.
+writer|Aldous Huxley|Experience is not what happens to a man; it is what a man does with what happens to him.
+writer|Joan Didion|We tell ourselves stories in order to live.
+writer|Hunter S. Thompson|Buy the ticket, take the ride.
