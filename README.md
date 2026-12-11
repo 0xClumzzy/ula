@@ -1,6 +1,6 @@
 # ula ♡
 
-> A short quote from hackers, philosophers and psychologists, every time you
+> A short quote, every time you
 > open a terminal.
 
 A fastfetch-style splash for your shell: the `ula` wordmark and one quote in a
