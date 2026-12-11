@@ -4,8 +4,7 @@
 > open a terminal.
 
 A fastfetch-style splash for your shell: the `ula` wordmark and one quote in a
-little framed card, in the same pastel truecolor as [hug](../hug) and
-[hippo](../hippo). No network, no accounts, no config.
+little framed card
 
 ```
   ♡ ula
